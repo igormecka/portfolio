@@ -94,11 +94,12 @@ dialog button{min-height:44px;padding:0 18px;border:0;border-radius:99px;backgro
     const [x, y] = b.dataset.v.split(','), v = grupos[x].videos[y], m = document.createElement(v.insta ? 'iframe' : 'video');
     if (v.insta) { m.src = `https://www.instagram.com/reel/${v.insta}/embed/`; m.allow = 'autoplay; fullscreen'; m.title = v.titulo; }
     else { m.controls = m.autoplay = m.playsInline = true; m.poster = `assets/video/${v.arq}.jpg`; m.src = `assets/video/${v.arq}.mp4`; }
-    previas.forEach(p => p.pause()); $('nome').textContent = v.titulo; $('tela').replaceChildren(m); $('player').showModal();
+    soltar(); previas.forEach(p => p.pause()); $('nome').textContent = v.titulo; $('tela').replaceChildren(m); $('player').showModal();
   };
+  const soltar = () => { const m = $('tela').firstElementChild; if (m?.tagName === 'VIDEO') { m.pause(); m.removeAttribute('src'); m.load(); } $('tela').replaceChildren(); };
   $('fechar').onclick = () => $('player').close();
   $('player').onclick = e => { if (e.target === $('player')) $('player').close(); };
-  $('player').onclose = () => { if ($('player').open) return; $('tela').replaceChildren(); previas.forEach(p => { olho.unobserve(p); olho.observe(p); }); };
+  $('player').onclose = () => { if ($('player').open) return; soltar(); previas.forEach(p => { olho.unobserve(p); olho.observe(p); }); };
 }
 </script>
 </body>
