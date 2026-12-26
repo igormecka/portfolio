@@ -17,6 +17,12 @@ const grupos = [
     { arq: "concer", titulo: "Thiago Concer", tipo: "Conecta Mente, stories" },
     { arq: "raissa", titulo: "Raissa Soares", tipo: "Conecta Mente, stories" },
     { arq: "luauzinho", titulo: "Luauzinho Black November", tipo: "Cobertura" } ] },
+  { nome: "PCD Sem Dúvida", cor: "verde", texto: "Histórias reais para a CDL FM e o Fiat Inclui. Gravação e edição.", videos: [
+    { arq: "pcd-minasquad", titulo: "Minas Quad", tipo: "Rugby em cadeira de rodas" },
+    { arq: "pcd-camila", titulo: "Camila", tipo: "Canoagem" },
+    { arq: "pcd-heitor", titulo: "Heitor", tipo: "Escola e desenho" },
+    { arq: "pcd-evelyn", titulo: "Evelyn", tipo: "Bocha" },
+    { arq: "pcd-gigi", titulo: "Gigi", tipo: "Modelo" } ] },
   { nome: "Resenha de Craques", texto: "Reels do futebol da Rede 98.", lado: true, videos: [
     { arq: "chegada", titulo: "Chegada dos craques", tipo: "Rede 98", grande: true },
     { arq: "e-campeao", titulo: "É campeão", tipo: "Rede 98" },
